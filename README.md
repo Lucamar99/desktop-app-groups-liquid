@@ -43,9 +43,12 @@ guidance:
   lens, with a fresnel rim light, a specular highlight that follows the
   mouse, and colours sampled from your actual wallpaper.
 - **Clear centre, live background.** The middle of the popup is clear
-  glass with a light adaptive dimming, so the real background shows
-  through sharp and keeps moving -- video, animated wallpapers and
-  windows behind the popup stay alive inside the glass.
+  glass with only a whisper of adaptive dimming -- no visible tone
+  step against the desktop -- so the real background shows through
+  sharp and keeps moving: video, animated wallpapers and windows
+  behind the popup stay alive inside the glass. Labels carry a soft
+  shadow, like desktop icon labels, to stay readable on bright
+  wallpapers.
 - **Regular glass where you read.** The gear settings panel uses the
   frosted Regular variant with a stronger adaptive veil, so small text
   stays readable over any background. The search window sits in between.
